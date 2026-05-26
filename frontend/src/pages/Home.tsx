@@ -407,7 +407,7 @@ export default function Home() {
                 className="answer-rendering px-10 py-8 sm:px-5 sm:py-6 overflow-y-scroll max-h-[60vh] sm:max-h-[60vh] text-justify text-2xl sm:text-xl font-serif"
               >
                 {loading ? (
-                  <div className="text-center text-2xl">Loading...</div>
+                  <div className="text-center text-2xl">Loading (this might take a minute)...</div>
                 ) : (
                   <p className="whitespace-pre-wrap text-xl">{displayedText}</p>
                 )}
